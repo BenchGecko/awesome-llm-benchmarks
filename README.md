@@ -73,6 +73,7 @@ Maintained by [BenchGecko](https://benchgecko.ai) | [Full Model Rankings](https:
 - **ToolBench** - Large-scale tool-use evaluation with 16,000+ real-world APIs from RapidAPI. Tests planning and API selection. [Paper](https://arxiv.org/abs/2305.16504)
 - **AgentBench** - Multi-environment agent evaluation across 8 distinct environments including OS, database, web, and game tasks. [Paper](https://arxiv.org/abs/2308.03688)
 - **TAU-bench** - Tool-Agent-User interaction benchmark evaluating agents in customer service scenarios with realistic tool use. [Paper](https://arxiv.org/abs/2406.12045)
+- **AICC Bench** - Tests when voice agents need to search given earlier results and whether a correct spoken answer reaches the caller in time. [Paper](https://arxiv.org/abs/2612.30293) | [Dataset](https://huggingface.co/datasets/sungguk/aicc-bench)
 - **Gorilla** - API call generation benchmark testing ability to generate correct API calls for 1,645 APIs. [Paper](https://arxiv.org/abs/2305.15334) | [Website](https://gorilla.cs.berkeley.edu/)
 - **OSWorld** - Benchmark for multimodal agents on real computer environments with full OS interaction (Ubuntu). [Paper](https://arxiv.org/abs/2404.07972) | [Website](https://os-world.github.io/)
 - **MLE-bench** - Machine learning engineering benchmark from Kaggle competitions. Tests end-to-end ML pipeline skills. [Paper](https://arxiv.org/abs/2410.07095)
